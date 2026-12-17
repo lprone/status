@@ -4,17 +4,17 @@
     "url": "https://www.lprone.com.ar",
     "icon": "https://icons.duckduckgo.com/ip3/www.lprone.com.ar.ico",
     "slug": "lprone",
-    "status": "down",
+    "status": "up",
     "uptime": "98.87%",
-    "uptimeDay": "89.36%",
-    "uptimeWeek": "83.91%",
-    "uptimeMonth": "96.30%",
+    "uptimeDay": "87.00%",
+    "uptimeWeek": "83.57%",
+    "uptimeMonth": "96.22%",
     "uptimeYear": "96.79%",
     "time": 590,
-    "timeDay": 710,
-    "timeWeek": 752,
-    "timeMonth": 856,
-    "timeYear": 679,
+    "timeDay": 773,
+    "timeWeek": 765,
+    "timeMonth": 857,
+    "timeYear": 680,
     "dailyMinutesDown": {
       "2026-06-18": 334,
       "2026-06-20": 112,
@@ -86,7 +86,7 @@
       "2026-11-08": 953,
       "2026-12-13": 1193,
       "2026-12-14": 275,
-      "2026-12-17": 153
+      "2026-12-17": 187
     }
   }
 ]
